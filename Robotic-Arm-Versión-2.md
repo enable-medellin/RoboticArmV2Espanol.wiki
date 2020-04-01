@@ -3,7 +3,7 @@
 El Robotic Arm Versión 2 es una actualización de _El Medallo_, la cual es la prótesis biónica de código abierto más barata de fabricar a nivel global creada en e-NABLE Medellín. El diseño mecánico del dispositivo es una variación del [Kwawu Arm (por Jacquin Buchanan)](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).En el siguiente menú, algunos de estos enlaces llevan a pasos de la primera versión ya que son los mismos para esta versión.
 
 1. Preparación
-    1. [Lista de las partes]()
+    1. [Lista de partes](Lista-de-partes-V2)
     1. [Recolección de información de beneficiario]()
     1. [Preparación de archivos]()
     1. [Form Fitting Insert]()
