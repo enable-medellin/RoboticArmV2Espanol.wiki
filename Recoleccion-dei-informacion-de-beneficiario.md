@@ -6,7 +6,7 @@ Esta página cubre el proceso de escaneo del miembro residual de los beneficiari
 
 # Valoración de la viabilidad del EMG
 
-Para la primera vez deberías asegurar tener en una protoboard un Arduino (puede ser cualquier Arduino, nosotros usamos un Uno y en la imagen mostramos un Beetle) y los EMG. Puedes usar este circuito para probar que los sensores EMG funcionan con el beneficiario específicamente. Primero sigue las instrucciones del cápitulo de [carga del código]() y luego el cápitulo de [Carga de codigo]
+Para la primera vez deberías asegurar tener en una protoboard un Arduino (puede ser cualquier Arduino, nosotros usamos un Uno y en la imagen mostramos un Beetle) y los EMG. Puedes usar este circuito para probar que los sensores EMG funcionan con el beneficiario específicamente. Primero sigue las instrucciones del cápitulo de [carga del código]().
 
 Asegúrate de hacer esto antes de construir el brazo puesto que hay un cambio en las señales electromiográficas del beneficiario, de lo contrario no va a ser lo suficientemente fuerte para trabajar de forma fiable. 
 
