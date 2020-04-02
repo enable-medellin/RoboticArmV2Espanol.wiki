@@ -2,11 +2,11 @@
 
 Esta página cubre el proceso de escaneo del miembro residual de los beneficiarios y la toma de medidas para acomodar la prótesis.
 
-> Algunas partes de la documentación acá presentada fueron copiadas del pdf: "Printing and Assembly of Kwawu Arm 2.0 Socket Version" el cual fue escrito por Jacquin Buchanan, los archivos originales pueden encontrarse [aquí] (http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
+> Algunas partes de la documentación acá presentada fueron copiadas del pdf: "Printing and Assembly of Kwawu Arm 2.0 Socket Version" el cual fue escrito por Jacquin Buchanan, los archivos originales pueden encontrarse [aqui](http://ocltoolkit.h2020ibus.eu/product/kwawu-socket-design-external-affiliate-product).
 
 # Valoración de la viabilidad del EMG
 
-Para la primera vez deberías asegurar tener en una protoboard un Arduino (puede ser cualquier Arduino, nosotros usamos un Uno y en la imagen mostramos un Beetle) y los EMG. Puedes usar este circuito para probar que los sensores EMG funcionan con el beneficiario específicamente. Primero sigue las instrucciones del cápitulo de [carga del código]().
+Para la primera vez deberías asegurar tener en una protoboard un Arduino (puede ser cualquier Arduino, nosotros usamos un Uno y en la imagen mostramos un Beetle) y los EMG. Puedes usar este circuito para probar que los sensores EMG funcionan con el beneficiario específicamente. Primero sigue las instrucciones del cápitulo de [carga del código]() y luego el cápitulo de [Carga de codigo]
 
 Asegúrate de hacer esto antes de construir el brazo puesto que hay un cambio en las señales electromiográficas del beneficiario, de lo contrario no va a ser lo suficientemente fuerte para trabajar de forma fiable. 
 
@@ -26,9 +26,9 @@ Hay varias medidas que se necesitan del beneficiario, las mediciones de circunfe
 
 ## Escaneo 3D de la extremidad residual
 
-> Este escaneo en 3D puede ser apropiado para crear un socket prostético, pero no será explicado en esta guía Estamos creando una inserción que ejecuta una función similar a las correas de velcro implementadas para muchos brazos mecánicos de e-NABLE. Por favor lee el [disclaimer]((https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Form-Fitting-Insert#disclaimer).
+> Este escaneo en 3D puede ser apropiado para crear un socket prostético, pero no será explicado en esta guía Estamos creando una inserción que ejecuta una función similar a las correas de velcro implementadas para muchos brazos mecánicos de e-NABLE. Por favor lee el [disclaimer](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Form-Fitting-Insert#disclaimer).
 
-Para este proceso usamos el programa [Structure Scanner] (https://structure.io/), pero cualquier escáner 3D con suficientemente alta calidad se puede usar. Incluso hay formas de hacer funcionar un kinect de xbox como un scanner 3D (aunque puede ser complicado y producir resultados pobres).
+Para este proceso usamos el programa [Structure Scanner](https://structure.io/), pero cualquier escáner 3D con suficientemente alta calidad se puede usar. Incluso hay formas de hacer funcionar un kinect de xbox como un scanner 3D (aunque puede ser complicado y producir resultados pobres).
 
 ### Hardware requerido y herramientas:
 Hardware:
@@ -42,7 +42,7 @@ Hardware:
 * Skanect Calibrator app (Para la calibración incial del Structure Scanner a la cámara de tu dispositivo. Puedes seguir las instrucciones dentro de la app).
 * Skanect Computer Software Package
 
-Todo el software y hardware de Skanect scanning puede ser comprado y descargado (con un costo) [aquí] (https://skanect.occipital.com/).
+Todo el software y hardware de Skanect scanning puede ser comprado y descargado (con un costo) [aqui](https://skanect.occipital.com/).
 
 ### Condiciones
 * Una habitación espaciosa y bien iluminada (con luz natural), con una silla posicionada en el centro. - esto no puede ser en exteriores debido a la sobreexposición.
