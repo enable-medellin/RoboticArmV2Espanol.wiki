@@ -8,7 +8,7 @@ El Robotic Arm Versión 2 es una actualización de _El Medallo_, la cual es la p
     1. [Preparación de archivos](https://github.com/enable-medellin/RoboticArmV2Espanol/wiki/Preparacion-de-archivos-V2)
     1. [Form Fitting Insert]()
 1. Fabricación
-    1. [Impresión]()
+    1. [Impresión](Impresion)
     1. [Solicitud del diseño de PCB]()
     1. [Calibración de EMG]()
     1. [Carga del código]()
