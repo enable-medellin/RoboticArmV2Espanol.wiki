@@ -4,7 +4,7 @@ El Robotic Arm Versión 2 es una actualización de _El Medallo_, la cual es la p
 
 1. Preparación
     1. [Lista de partes](Lista-de-partes-V2)
-    1. [Recolección de información de beneficiario]()
+    1. [Recolección de información de beneficiario](Recoleccion-dei-informacion-de-beneficiario)
     1. [Preparación de archivos]()
     1. [Form Fitting Insert]()
 1. Fabricación
