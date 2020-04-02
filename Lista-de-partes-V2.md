@@ -53,10 +53,10 @@ Estos son los principales componentes que se requieren para hacer un prototipo f
 ![alt][utilityknife] | Bisturí o navaja para pulir. Una navaja afilada ayuda a limpiar el "rizado" de las partes flexibles.
 ![alt][pliers] | Un par de pinzas de punta pueden ser útiles.
 ![alt][heatgun] | Una pistola caliente es muy útil para termo-formar. Y un par de guantes de cuero para manipular el plástico caliente (Esto reemplaza el recipiente con agua hirviendo).
-![alt][plasti] | Plasti Dip - clear. I paint this on the fingertips and the entire palm grip area. It is durable when used with the primer.
-![alt][thread] | A thread Tap tool is handy. You can always heat a metal bolt and use it to clean the threads in the plastic. But a tapping tool is made to do this. You likely will only need a few sizes.
-![alt][epoxy] | 2-Part epoxy, Chloroform (for PLA) or Acetone (foor ABS) to assemble arm pieces if printing in 2 parts. 
-![alt][strippers] | Wire strippers. These can be useful and save time if you have difficulty stripping wire with wire cutters. 
+![alt][plasti] | Vinilo líquido Plasti Dip. Pinto la punta de los dedos y la zona entera de agarre de la palma. Es durable cuando se usa con el tapaporos.
+![alt][thread] | Una herramienta de roscado es de utilidad. Puedes calentar el tornillo de metal y usarlo para definir los conductos del plástico. Pero una "tapping tool" es para esto.  A thread Tap tool is handy. You can always heat a metal bolt and use it to clean the threads in the plastic. But a tapping tool is made to do this. Es posible que solo necesite unos pocos tamaños.
+![alt][epoxy] | Epoxy de 2 partes, Cloroformo (para PLA) o Acetona (para ABS) para ensamblar las piezas del brazo si se imprimieron en dos partes
+![alt][strippers] | Pela cables Este puede ser útil para ahorrar tiempo si tienes dificultad pelando un cable con el corta cables. 
 ![alt][goodsolder] | Estación de soldadura con temperatura ajustable.
 ![alt][solderstation] | Estructura para soldar, con ganchos para sostener los componentes, lupa, etc. 
 
