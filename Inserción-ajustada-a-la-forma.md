@@ -1,0 +1,6 @@
+<img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Upper%20Arm%20Assembly%20Rendering.jpg" width="700" align="middle">
+
+# Disclaimer
+Las instrucciones presentadas a continuación son de una inserción ajustada a la forma, **no un socket protesico**. Un socket postesico esta diseñado para aplicar selectivamente presión a la articulación de codo de un paciente para dar apoyo firme. Nuestro diseño en cambio integra el brazo biónico a la extremidad residual usando un ajuste personalizado con correas, amarrando la parte inferior de la región de húmero y tríceps. Realimentación del usuario en confort y áreas de sensibilidad es utilizado para pulir el producto final. Mientras esta aproximación ha probado ser funcional hasta el momento, no es considerado un socket protesico.
+
+Si deseas crear un socket apropiado que interaccione correctamente con la anatomía de la extremidad residual, desafortunadamente no hay guías que sintamos puedan ser recomendadas que sean lo suficientemente comprensiva. Sin embargo, si decides tomar esta tarea, el flujo de trabajo detallado a continuación puede facilmente ser aplicado para producir una interfaz biónica-extremidad funcional. Recomendamos consultar profesionales con conocimiento especializado en diseño de prótesis. 
