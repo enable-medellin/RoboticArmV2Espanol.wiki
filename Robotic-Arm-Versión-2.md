@@ -15,6 +15,6 @@ El Robotic Arm Versión 2 es una actualización de _El Medallo_, la cual es la p
 1. Ensamble
     1. [Ensamblado del Kwawu Arm](Ensamble-del-Kwawu-Arm) 
 1. Guía de usuario
-    1. [Guía de usuario]()
+    1. [Guía de usuario](Guia-de-usuario-Robotic-Arm-V2)
 1. Documentación técnica
     1. [Creación del diseño de PCB]()
