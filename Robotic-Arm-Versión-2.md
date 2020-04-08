@@ -11,7 +11,7 @@ El Robotic Arm Versión 2 es una actualización de _El Medallo_, la cual es la p
     1. [Impresión](Impresion)
     1. [Solicitud del diseño de PCB](Solicitud-del-diseño-en-PCB)
     1. [Calibración de EMG](Calibración-de-EMG-Version-2)
-    1. [Carga del código]()
+    1. [Carga del código](Carga-del-código)
 1. Ensamble
     1. [Ensamblado del Kwawu Arm]() 
 1. Guía de usuario
