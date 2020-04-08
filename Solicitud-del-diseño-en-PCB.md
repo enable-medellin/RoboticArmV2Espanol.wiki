@@ -37,7 +37,7 @@ Continuando con tu órden, tienes que subir el archivo gerber en modo zip que pr
 ***
 Después de eso, puedes hacer el pago por el diseño y esperar a que llegue el encargo a la dirección que colocaste. Recuerda guardar todos los recibos e información que te han dado, en caso de que algo vaya mal con el envío.
 
-# *2. Encargo y soldadura del dispositivo**
+# **2. Encargo y soldadura del dispositivo**
 
 Una vez tengas la tarjeta del PCB, debería verse como a continuación:
 
