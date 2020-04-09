@@ -1,20 +1,23 @@
 <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Upper%20Arm%20Assembly%20Rendering.jpg" width="700" align="middle">
 
-# Disclaimer
+## Disclaimer
+
 Las instrucciones presentadas a continuación son de una inserción ajustada a la forma, **no un socket protésico**. Un socket postesico esta diseñado para aplicar selectivamente presión a la articulación de codo de un paciente para dar apoyo firme. Nuestro diseño en cambio integra el brazo biónico a la extremidad residual usando un ajuste personalizado con correas, amarrando la parte inferior de la región de húmero y tríceps. Realimentación del usuario en confort y áreas de sensibilidad es utilizado para pulir el producto final. Mientras esta aproximación ha probado ser funcional hasta el momento, no es considerado un socket protesico.
 
 Si deseas crear un socket apropiado que interaccione correctamente con la anatomía de la extremidad residual, desafortunadamente no hay guías que sintamos puedan ser recomendadas que sean lo suficientemente comprensiva. Sin embargo, si decides tomar esta tarea, el flujo de trabajo detallado a continuación puede facilmente ser aplicado para producir una interfaz biónica-extremidad funcional. Recomendamos consultar profesionales con conocimiento especializado en diseño de prótesis. 
 
 Si tienes alguna guía o recursos sugeridos que sean apropiados para esta aplicación o tienes experiencia con prótesis y quires ayudar, por favor contactate con nosotros en enablemedellin@gmail.com.
 
-#Introducción
+# Introducción
+
 <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/exploded%20view%204.jpg" width="700" align="middle"> 
 
 El diseño que hemos ideado acá es una interfaz biónica al la extremidad residual que se integra directamente a la parte superior del antebrazo y satisface nuestro objetivo de modularidad completa de todos los componentes internos. El flujo de trabajo ilustrado a continuación va a través del proceso de preparar el escáneo del beneficiario, la creación de "castings" del brazo modelo, y la integración de diseño de socket del Kwawu Arm 2.0. Como se mencionó previamente, para aquellos interesados en utilizar otros diseños de brazos o socket clásicos, este flujo de trabajo es traducible (notas para estas modificaciones también son incluidas a continuación).
 
 <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/exploded%20view%202.jpg" width="700" align="middle"> 
 
-#Prerrequisitos
+# Prerrequisitos
+
 Este tutorial está orientado a individuos con alguna experiencia con herramientas comunes de modelado CAD tal como Autodesk, Inventor o Solidworks. Con experiencia en manipulación de enmallados es alrtamente recomendado para reducir el diseño y abordar problemas de impresión en el camino.
 
 Previo al comienzo el proceso de diseño para un beneficiario en necesidad de una interfaz, recomendamos tomar el curso: "Autodesk Product Design Course in Prosthetic Design", lo puedes encontrar [aqui](https://academy.autodesk.com/course/119049/product-design-prosthetic-design). Mientras el curso se enfoca en prótesis de pierna, el contenido es adaptable a nuestros procesos y proporciona una fuerte fundamentación en el uso de los entornos de modelado de Fusion 360.
@@ -22,16 +25,19 @@ Previo al comienzo el proceso de diseño para un beneficiario en necesidad de un
 El proceso completo aquí descrito tomo 20 horas (de principio a fin) en completar para nuestro beneficiario, incluyendo la completación del curso, aprendizaje de los procedimientos de modificación de enmallados e integración de socket. Sin embargo, ahora estamos en capacidad de replicar el flujo de trabajo en 2 horas consistentes.
 
 ## Software Requerido
+
 * Meshmixer - para modificaciones y simplificaciones ágiles de los escaneos 3D
 * Meshlab (opcional) - para reparación detallada y análisis de mallas
 * Fusion 360 - para casting de socket e integración con la parte superior del brazo
 * Software de slicing de libre elección - para impresión 3D en la calidad deseada
 
 ## Herramientas recomendadas
+
 * Estación de trabajo - asegurar los minimos requerimientos del sistema para modelado 3D y tareas de renderizado.
 * Tablet de dibujo (opcional) - útil para crear bocetos
 
 # Refinamiento del escáneo 3D - Meshmixer/Meshlab
+
 Los escáneos 3D son una herramiento versátil para capturar modelos digitales de las extremidades residuales de los beneficiarios. Sin embargo, en algunas ocasiones los escáneos requieren algunos procesados y reparaciones previos al proceso de diseño de socket. Meshmixer es nuestro software de elección para estas tareas. Un análisis más comprensivo de mallas puede ser realizado en Meshlab cuando la calidad del escáneo es extremadamente pobre.
 
 1.	Adquiere el escaneo del beneficiario en un formato de archivo OBJ. Importalo a **Meshmixer* y usa el cubo de vista para inspeccionar la malla.
@@ -56,6 +62,7 @@ _ enmallado refinado listo para usar_
 
 
 # Creación del cuerpo del socket - Autodesk Fusion 360
+
 Con un modelo limpio de la extremidad residual del beneficiario, podemos proceder a crear el cuerpo del socket. Fusion 360 permite crear eficientemente un casting de la extermidad del beneficiario y modificar las regiones del cuerpo del socket basado en las consideraciones de soporte y confort. Nos gustaría nuevamente reiterar que el diseño no está considerado como un socket protésico, pero el mismo flujo de trabajo puede usarse para producir sockets proporcionados por un especialista.
 
 1.	Abre **Fusion 360** y en el panel de la izquierda, crea un nuevo proyecto **New Project** para trabajar en el diseño del socket. Dentro del proyecto, puedes subir el escaneo modificado OBJ como también otros modelos que quisieras usar luego en el proceso de diseño.
