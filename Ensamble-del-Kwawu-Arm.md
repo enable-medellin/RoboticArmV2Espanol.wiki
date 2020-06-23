@@ -67,7 +67,24 @@ Una vez hayas terminado de tirar de cada una de las cuerdas, asegurate que cada 
 
 ## Cómo colocar el tornillo de la muñeca
 
-Atornilla el tornillo de la muñeca en el antebrazo. Luego coloca el buje de compresión de muñeca (wrist compression bushing) sobre el tornillo. Ahora atornilla la mano en la parte restante, asegúrate que la parte plana del tornillo se encuentre en dirección de la mano y la parte abierta hacia el brazo. El perímetro externo del buje debe encajar sobre el brazo para cubrir la brecha. Este buje le permite al beneficiario ajustar la posición de la mano realizando una rotación de 1/4 en cualquiera de las dos direcciones y mantener esta posición. Puede cortar una arandela de la espuma que estás utilizando para el revestimiento en lugar del buje impreso de TPU. Lo importante es que la espuma proporcione compresión suficiente para mentener la mano firme en varios ángulos.
+Atornilla el tornillo de la muñeca en el antebrazo. Luego coloca el buje de compresión de muñeca (wrist compression bushing) sobre el tornillo. Ahora atornilla la mano en la parte restante, asegúrate que la parte plana del tornillo se encuentre en dirección de la mano y la parte abierta hacia el brazo. El perímetro externo del buje debe encajar sobre el brazo para cubrir la brecha. Este buje le permite al beneficiario ajustar la posición de la mano realizando una rotación de 1/4 en cualquiera de las dos direcciones y mantener esta posición. Puede cortar una arandela de la espuma que estás utilizando para el revestimiento en lugar del buje impreso de TPU. Lo importante es que la espuma proporcione compresión suficiente para mantener la mano firme en varios ángulos.
 
 <img src="https://github.com/enable-medellin/El-Medallo-Bionic-Arm/blob/master/wiki_images/Documentation-AssemblingKwawuArm-ArmBolt.jpg" height="500"> 
 
+## Ensamble del resto del brazo y colocación de la caja del motor
+
+Antes de atornillar el antebrazo con el tornillo de la muñeca, asegúrese que la pieza MotorBox sea la correcta para el brazo que se encuentra ensamblando. Elija el servomotor y atornille la pieza ServoHorn a este, aquí es donde el cordón de nylon que contrae los dedos del brazo robótico se fija. Para esto se puede usar el tornillo que viene con el empaquetado del servo motor.
+
+ <img src="https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/1.jpeg" width="300"> 
+ <img src="https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/4.jpeg" width="300"> 
+
+Atornilla el servo motor a la pieza MotorBox de manera que los cables de conexión (rojo, naranja y café) estén en la dirección opuesta al tornillo de la muñeca. Luego, pega el PCB en la parte trasera del MotorBox. ¡No olvide cargar primero el código!
+
+<img src="https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/2.jpeg" width="300">
+<img src="https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/3.jpeg" width="300">  
+
+Inserte el antebrazo a la muñeca, luego ate el cordón de nylon proveniente del tornillo de la muñeca a uno de los agujeros del ServoHorn, asegúrese de hacer un nudo fuerte y que el cordón se encuentre en el centro de la rueda, de manera que no se salga cuando el servo motor comience a rotar. Esto es importante puesto que el agarre de la mano depende en cómo el cordón está atado al servo motor. Luego de esto puede pegar o atronillar la caja del motor (MotorBox) al interior del brazo, dejamos este paso a su decisión ya que cada antebrazo puede tener diferentes anchos, de manera que la ubicación del MotorBox puede variar.
+
+<img src="https://github.com/enable-medellin/RoboticArmV2/blob/master/wiki_images/5.jpg" width="700"> 
+
+Coloque el interruptor de encendido/apagado en su agujero respectivo del antebrazo, no requiere pegarse pero si se quiere asegurar de que no se salga, aplica un poco de silicona liquida en los bordes del agujero y luego coloca el interruptor. Ahora estamos listos para ensamblar el brazalete (Cuff) y el soporte de baterías, inserte el soporte de baterías al brazalete sin colocarle las baterías. Luego, use la pistola de calor para darle forma alrededor del tricep del beneficiario, o un objeto cilíndrico con el mismo radio de la persona que va a usar el brazo robótico. Atornille las puntas del brazalete al antebrazo y coloque las baterías. Ahora todo está en su respectivo lugar, el brazo robótico está listo para ser usado por el beneficiario. El propósito de los agujeros a los lados del brazalete es para atar el velcro alrededor del brazo del beneficiario.
