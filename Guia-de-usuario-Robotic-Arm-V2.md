@@ -48,4 +48,4 @@ Si no vas a usar las baterías por un periodo largo de tiempo, cárgalas complet
 Si tu brazo bionico se vuelve incomodo a medida que tu muñón crece y cambia, contacta a la organización que te proporcionó el brazo. Es probable de que necesiten medir nuevamente y acomoden una vez las medidas al brazo. No te preocupes, este es un proceso relativamente fácil comparado a hacer todo un nuevo brazo.
 
 ## Realimentación
-Si tu Robotic Arm V2 se rompe durante el uso cotidiano, hace ruidos inusuales o se tiene un comportamiento anormal, por favor contacta a e-NABLE Medellín al correo [enablemedellin@gmail.com](mailto:enablemedellin@gmail.com) o a quienes te hayan entregado el dispositivo. 
+Si tu Robotic Arm V2 se rompe durante el uso cotidiano, hace ruidos inusuales o se tiene un comportamiento anormal, por favor contacta a Humanos3D al correo [enablemedellin@gmail.com](mailto:enablemedellin@gmail.com) o a quienes te hayan entregado el dispositivo. 
