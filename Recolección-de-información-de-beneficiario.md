@@ -26,7 +26,7 @@ Hay varias medidas que se necesitan del beneficiario, las mediciones de circunfe
 
 ## Escaneo 3D de la extremidad residual
 
-> Este escaneo en 3D puede ser apropiado para crear un socket prostético, pero no será explicado en esta guía Estamos creando una inserción que ejecuta una función similar a las correas de velcro implementadas para muchos brazos mecánicos de e-NABLE. Por favor lee el [disclaimer](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Form-Fitting-Insert#disclaimer).
+> Este escaneo en 3D puede ser apropiado para crear un socket prostético, pero no será explicado en esta guía Estamos creando una inserción que ejecuta una función similar a las correas de velcro implementadas para muchos brazos mecánicos de Humanos3D. Por favor lee el [disclaimer](https://github.com/enable-medellin/El-Medallo-Bionic-Arm/wiki/v1-Form-Fitting-Insert#disclaimer).
 
 Para este proceso usamos el programa [Structure Scanner](https://structure.io/), pero cualquier escáner 3D con suficientemente alta calidad se puede usar. Incluso hay formas de hacer funcionar un kinect de xbox como un scanner 3D (aunque puede ser complicado y producir resultados pobres).
 
